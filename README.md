@@ -35,11 +35,13 @@ The dataset is not included in this repository because of its large size.
 ### Project Structure
 
 Road-Defect-Detection-Using-Deep-Learningg/
+│
 ├── .gitignore
 ├── CHANGELOG.md
 ├── README.md
 ├── requirements.txt
 ├── RDD2026 (3).ipynb
+│
 └── road_defect_web_app/
     ├── app.py
     └── best.pt
