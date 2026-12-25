@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+road_defect_web_app/detection_history/
+.ipynb_checkpoints/
