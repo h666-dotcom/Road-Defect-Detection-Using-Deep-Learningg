@@ -34,6 +34,7 @@ The dataset is not included in this repository because of its large size.
 
 ### Project Structure
 
+```text
 Road-Defect-Detection-Using-Deep-Learningg/
 │
 ├── .gitignore
@@ -45,7 +46,7 @@ Road-Defect-Detection-Using-Deep-Learningg/
 └── road_defect_web_app/
     ├── app.py
     └── best.pt
-
+```
 ### Installation and Setup
 
 1. Install Python.
